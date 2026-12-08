@@ -80,14 +80,17 @@
 
 从“全世界无产阶级联合起来”、“阶级斗争为纲领”
 
-到现在的
+到以前的：
+
+“以经济建设为中心”
+
+到现在的：
 
 “实现中华民族的伟大复兴”
 
-可以试想一下，如果在“实现中华民族的伟大复兴”的过程中，有损害其他国家的“无产阶级”的利益怎么办；或者我国的“有产阶级”是“实现中华民族伟大复兴”必不可少的力量怎么办，还要搞阶级斗争吗？
+可以试想一下，如果在“实现中华民族的伟大复兴”、“以经济建设为中心”的过程中，有损害其他国家的“无产阶级”的利益怎么办；或者我国的“有产阶级”是“实现中华民族伟大复兴”必不可少的力量怎么办，还要搞阶级斗争吗？
 
 结果是毫无疑问的。
-
 
 > To many others Communist rule is also more palatable for being a reversion to the old order, only replacing the family with ther larger blood kin, the state, incorporating nationalism, the undisputed religion of our time.
 >
